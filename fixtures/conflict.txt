@@ -1,0 +1,4 @@
+Build a pilot for reviewing incoming service requests. The pilot must use a public model API.
+Deployment: The environment must stay offline, with no public internet egress.
+Objective: Reduce manual review of incoming service requests.
+Users: Service desk coordinators.

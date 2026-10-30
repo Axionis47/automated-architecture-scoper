@@ -1,0 +1,10 @@
+Reduce the time spent triaging warehouse exceptions while keeping records inside our site.
+
+Objective: Shorten dock exception review while preserving operator sign-off.
+Users: Three warehouse shift leads.
+Sponsor: Warehouse operations manager.
+Data: Synthetic dock receipts and a supervisor-approved redacted exception export.
+Baseline: Median review time is 12 minutes per exception.
+Target: Median review time at or below 8 minutes per exception.
+Deployment: Processing must stay on premises with no public internet egress.
+Raw records must remain inside the approved boundary.
